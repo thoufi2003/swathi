@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Little World of Swathi Auntyy 💗</title>
+<meta name="description" content="An interactive 18th birthday surprise for Swathi, made with love by her sisters.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💗%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Sans:wght@400;500;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+<canvas id="fx" aria-hidden="true"></canvas><div id="hearts" aria-hidden="true"></div>
+
+<div id="lock">
+  <div class="lockbox">
+    <p class="script big">Hey, Swathi! 💗</p>
+    <p>God has created a little world just for you.<br>A world filled with memories, love, laughter and surprises.<br><b>Are you ready to enter?</b></p>
+    <div class="slots" id="slots" aria-live="polite"><i></i><i></i><i></i><i></i></div>
+    <div class="pad" id="pad"></div>
+    <button class="btn" id="unlock">Unlock 💗</button>
+    <p class="hint" id="hint">Hint: your birthday, date then month</p>
+  </div>
+</div>
+
+<header id="nav">
+  <a class="logo script" href="#hello">Swathi Auntyy 💗</a>
+  <nav id="links" aria-label="Sections"><a href="#hello">Welcome</a><a href="#balloons">Balloons</a><a href="#sisters">Sisters</a><a href="#family">Family</a><a href="#gallery">Photos</a><a href="#faves">Favourites</a><a href="#gifts">18 Gifts</a><a href="#letter">Letter</a></nav>
+  <button class="pill" id="snd" aria-label="Toggle music">🔇</button>
+  <button class="pill" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+</header>
+
+<main>
+<section id="hello" class="sec hero">
+  <p class="script sub">A little world of Swathi</p>
+  <h1>HAPPY 18TH BIRTHDAY, SWATHI AUNTY! 🎂</h1>
+  <p class="lead">18 years of smiles, memories, mischief and endless sisterhood.</p>
+  <figure class="pol hero-pol"><div class="ph photo-slot"><img src="assets/images/swathi.jpg" alt="Swathi" onerror="this.hidden=true; this.nextElementSibling.hidden=false"><span hidden>📷<br>Add swathi.jpg to assets/images</span></div><figcaption>Our sweetest Swathi 💕</figcaption></figure>
+  <button class="btn" id="party">Let’s celebrate 🎉</button>
+  <div class="floaties" aria-hidden="true"><span>🎈</span><span>🎈</span><span>🎈</span><span>🌸</span></div>
+</section>
+
+<section id="balloons" class="sec rv">
+  <h2>Pop the balloons!</h2><p class="lead" id="bcount">Tap all 4 · 0/4 popped</p>
+  <div class="bls" id="bls"></div><p class="wishline" id="wishline" aria-live="polite"></p>
+  <p class="final-b" id="bfinal">Four balloons, four wishes, and a million reasons to smile. All our wishes are for you, Swathi! 💗</p>
+</section>
+
+<section id="cake" class="sec rv">
+  <h2>Make a wish</h2>
+  <div class="cake" id="cakebox"><div class="deco">🎀 🎀 🎀</div><div class="cd"><div class="fl"></div></div><div class="layer top"></div><div class="layer mid"></div><div class="layer bot"></div></div>
+  <button class="btn" id="blow">Blow the candle 🕯️</button>
+  <p class="wishline hid" id="cakemsg">Close your eyes, make a wish, and believe that beautiful things are waiting for you. ✨</p>
+</section>
+
+<section id="roses" class="sec rv">
+  <h2>A bouquet for you</h2><div class="bouq">💐</div>
+  <div class="stag msgs"><p>To the girl who makes our little world brighter.</p><p>Your smile is one of our favourite things.</p><p>May your life always bloom with happiness.</p><p>Never forget how special you are to us. 🌹</p></div>
+</section>
+
+<section id="sisters" class="sec rv">
+  <h2>THREE SISTERS. ONE HEART. FOREVER FAMILY.</h2>
+  <p class="script big">Charumathi ❤️ Srimathi ❤️ Swathi</p>
+  <div class="trio">
+    <figure class="pol r1"><div class="ph photo-slot"><img src="assets/images/charumathi.jpg" alt="Charumathi" onerror="this.hidden=true; this.nextElementSibling.hidden=false"><span hidden>📷<br>Add charumathi.jpg to assets/images</span></div><figcaption>Charumathi</figcaption></figure>
+    <figure class="pol r2"><div class="ph photo-slot"><img src="assets/images/srimathi.jpg" alt="Srimathi" onerror="this.hidden=true; this.nextElementSibling.hidden=false"><span hidden>📷<br>Add srimathi.jpg to assets/images</span></div><figcaption>Srimathi</figcaption></figure>
+    <figure class="pol r3"><div class="ph photo-slot"><img src="assets/images/swathi-portrait.jpg" alt="Swathi" onerror="this.hidden=true; this.nextElementSibling.hidden=false"><span hidden>📷<br>Add swathi-portrait.jpg to assets/images</span></div><figcaption>Swathi</figcaption></figure>
+  </div>
+  <div class="stag quotes">
+    <blockquote>Three different personalities, three different dreams, but one beautiful bond that will never fade.</blockquote>
+    <blockquote class="ta">Namma moonu perum eppovume ippadiye onna irukkanum di!</blockquote>
+    <blockquote>Sometimes we fight, sometimes we laugh, sometimes we annoy each other. But no matter what happens, we will always stand together.</blockquote>
+    <blockquote class="ta">Sandai potalum, kovapattalum, sirichalum, azhuthalum... kadaisila namma moonu perum onna dhaan iruppom.</blockquote>
+    <blockquote>You are not just my younger sister, Swathi. You are a piece of my heart, a part of my childhood and a forever part of my life.</blockquote>
+    <blockquote>Even when life gets difficult, remember that you never have to face it alone. You have two sisters who will always be there for you.</blockquote>
+    <blockquote class="ta">Unakku enna problem vandhaalum, un kooda naanga rendu perum iruppom. Don’t ever feel alone, Swathi.</blockquote>
+    <blockquote class="ta">Nee eppovume happy-ah irukkanum. Un smile dhaan engalukku romba mukkiyam.</blockquote>
+    <blockquote class="ta">Distance irundhaalum, situation eppadi irundhaalum, namma bond eppovume maaradhu.</blockquote>
+  </div>
+</section>
+
+<section id="family" class="sec rv cream">
+  <h2>OUR LITTLE FAMILY, OUR BIGGEST STRENGTH.</h2>
+  <div class="fam">
+    <p>Our Appa and Amma may not be physically beside us, but their love will always remain within us.</p>
+    <p>The memories they gave us, the values they taught us and the family they built will forever be a part of who we are.</p>
+    <p>With Appai’s love and blessings, we continue our journey together.</p>
+    <p>No matter how life changes, the bond between us will always remain. 🌷</p>
+    <p class="ta">Appa Amma namma kooda illainaalum, avanga paasam namma kooda eppovume irukkum.<br>Avanga memories namma heart-la eppovume irukkum.<br>Namma ellarum onna irukkom. Adhu dhaan namma strength.</p>
+  </div>
+</section>
+
+<section id="gallery" class="sec rv">
+  <h2>Our scrapbook</h2><p class="lead">Tap a photo to see it bigger.</p>
+  <div class="gal" id="gal"></div>
+</section>
+
+<section id="faves" class="sec rv">
+  <h2>THE SWATHI STARTER PACK 😋</h2><p class="script big">Things that make Swathi happy!</p>
+  <div class="foods" id="foods"></div>
+</section>
+
+<section id="dreams" class="sec rv cream">
+  <h2>YOUR DREAMS ARE WAITING FOR YOU, SWATHI.</h2>
+  <div class="stag msgs">
+    <p>Never stop dreaming just because the journey looks difficult.</p>
+    <p>Your future is waiting for the brave decisions you make today.</p>
+    <p>Take your time, learn, grow, fall, rise and keep moving forward.</p>
+    <p>You don’t have to be perfect. Just believe in yourself and keep trying.</p>
+    <p class="ta">Un goal enna irundhaalum, adha achieve panna nee capable.</p>
+    <p class="ta">Slow-ah ponaalum parava illa. Aana un dreams-ah mattum vittudadha.</p>
+    <p class="ta">Un mela nee nambikkai vechuko. Naanga eppovume un side-la iruppom.</p>
+  </div>
+</section>
+
+<section id="gifts" class="sec rv">
+  <h2>18 GIFTS FOR OUR 18-YEAR-OLD GIRL.</h2><p class="lead">Tap a gift to open it 🎁</p>
+  <div class="gifts" id="giftgrid"></div>
+  <div class="giftmsg" id="giftmsg" aria-live="polite">Pick a gift!</div>
+  <p class="final-b show">18 gifts cannot measure how much you mean to us. Each one is just a tiny reminder of how much you are loved.</p>
+</section>
+
+<section id="letter" class="sec rv">
+  <h2>A letter for you</h2><p class="lead" id="lhint">Tap the envelope to open</p>
+  <button class="env" id="env" aria-label="Open the letter"><span class="seal">❤</span></button>
+  <article class="letter" id="theletter">
+    <p>My dearest Swathi,</p>
+    <p>Happy 18th birthday, my sweet girl! 🥹💗</p>
+    <p>I don’t know if I tell you this enough, but you are one of the most special people in my life.</p>
+    <p>From our silly conversations and little fights to the memories that only we understand, every moment with you means so much to me.</p>
+    <p>Life has not always been easy for us. But I am grateful that we have each other.</p>
+    <p>You are not just my younger sister. You are a part of my heart, my childhood and my forever family.</p>
+    <p>I may tease you, scold you and annoy you sometimes, but never ever doubt how much I care about you.</p>
+    <p>Keep smiling. Eat all the biriyani and egg puffs you want. Follow your dreams. Be brave. Protect your beautiful heart.</p>
+    <p>Whenever life feels difficult, remember that Charumathi and I will always be beside you.</p>
+    <p>You are never alone, Swathi.</p>
+    <p>I wish you a life filled with happiness, success, good health, beautiful memories and endless reasons to smile.</p>
+    <p>Love you loads, thangachi! 🫂💗</p>
+    <p class="sign">Forever yours,<br>Srimathi.</p>
+  </article>
+</section>
+
+<section id="finale" class="sec rv finale">
+  <div class="bouq">🎁</div>
+  <h2>WE LOVE YOU FOREVER, SWATHI! 💗</h2>
+  <p class="lead">May your 18th year be filled with beautiful beginnings, unforgettable memories, peaceful days, endless laughter and dreams coming true.</p>
+  <p class="ta fin">Happy birthday di chellam!<br>Eppovume ippadiye sirichite iru.<br>Unakku ella nalladhum nadakkanum.<br>Nee life-la nalla achieve pannanum.<br>Unakku naanga rendu perum eppovume iruppom.<br>Love you so much, Swathi! 💗</p>
+  <p class="script big">Forever your sisters,<br>Charumathi &amp; Srimathi.</p>
+  <button class="btn" id="again">More 🎊</button>
+</section>
+</main>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button id="lbx" aria-label="Close">✕</button><div id="lbc"></div></div>
+<audio id="bgmusic" src="assets/music/background-song.mp3" loop preload="none"></audio>
+<script src="js/script.js"></script>
+</body>
+</html>
